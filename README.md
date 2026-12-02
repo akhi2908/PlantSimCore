@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [akhi2908/ProcessSimulator](https://github.com/akhi2908/ProcessSimulator) (folder `PlantSimCore/`), with its full history. This repository is archived and no longer updated.
+
 # PlantSimCore (`plantsim`)
 
 Shared core for the plant historian simulators (AmmoniaSim, UreaSim, ...). A unit simulator supplies its
